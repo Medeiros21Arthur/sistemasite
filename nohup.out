@@ -161,3 +161,10 @@ Not Found: /favicon.ico
 [31/Oct/2025 18:55:47] "GET /admin/ HTTP/1.1" 200 10031
 [31/Oct/2025 18:55:53] "GET /admin/auth/user/ HTTP/1.1" 200 14530
 [31/Oct/2025 18:55:53] "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+Not Found: /
+[31/Oct/2025 19:38:51] "GET / HTTP/1.1" 404 2631
+Not Found: /
+[31/Oct/2025 19:54:41] "GET / HTTP/1.1" 404 2631
+[31/Oct/2025 19:54:42,099] - Broken pipe from ('198.235.24.254', 61048)
+Not Found: /
+[31/Oct/2025 21:34:42] "GET / HTTP/1.1" 404 2631
