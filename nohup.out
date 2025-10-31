@@ -157,3 +157,7 @@ Not Found: /favicon.ico
 [31/Oct/2025 18:37:29] "GET /admin/ HTTP/1.1" 200 10031
 [31/Oct/2025 18:37:31] "GET /admin/login/?next=/admin/ HTTP/1.1" 302 0
 [31/Oct/2025 18:37:32] "GET /admin/ HTTP/1.1" 200 10031
+[31/Oct/2025 18:55:42] "GET /usuarios/login/ HTTP/1.1" 200 4276
+[31/Oct/2025 18:55:47] "GET /admin/ HTTP/1.1" 200 10031
+[31/Oct/2025 18:55:53] "GET /admin/auth/user/ HTTP/1.1" 200 14530
+[31/Oct/2025 18:55:53] "GET /admin/jsi18n/ HTTP/1.1" 200 3342
